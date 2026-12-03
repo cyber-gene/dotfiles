@@ -17,7 +17,7 @@ jobs:
         with:
           fetch-depth: 1
 
-      - uses: JetBrains/junie-github-action@01609521de2e2d5cff40d778508dcb9e2d2713f7
+      - uses: JetBrains/junie-github-action@10a6164d170cfd31c608f4d35dac1eac9781e9b9
         with:
           junie_api_key: ${{ secrets.JUNIE_API_KEY }}
           # Update the same comment on subsequent Junie runs instead of adding new comments
